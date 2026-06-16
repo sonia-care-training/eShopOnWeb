@@ -6,7 +6,7 @@ on: [push, workflow_dispatch]
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
   RESOURCE-GROUP: rg-eshoponweb-sonia
-  LOCATION: eastus
+  LOCATION: spaincentral
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: a6f9a103-b417-4c55-a2bf-b30bf0c929e7
   WEBAPP-NAME: eshoponweb-webapp-sonia
